@@ -13,3 +13,4 @@ node_modules/
 bower_components/
 build/
 examples/test.sqlite
+config.bat
